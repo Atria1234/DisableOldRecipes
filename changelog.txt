@@ -1,0 +1,6 @@
+---------------------------------------------------------------------------------------------------
+Version: 1.0.0
+Date: 2026-11-30
+  Features:
+    - Disable recipes at runtime using a configurable hotkey on a selected recipe.
+    - List disabled recipes and re-enable them by name or list number.

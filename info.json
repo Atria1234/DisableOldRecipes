@@ -1,0 +1,10 @@
+{
+	"name": "DisableOldRecipes",
+	"version": "1.0.0",
+	"factorio_version": "2.1",
+	"title": "Disable old recipes",
+	"author": "Atria",
+	"contact": "tomas.chmelik2@gmail.com",
+	"homepage": "https://github.com/Atria1234/DisableOldRecipes",
+	"dependencies": []
+}
